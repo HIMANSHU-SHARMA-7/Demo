@@ -33,7 +33,6 @@ Rectangle mergeRectangles(Rectangle r1, Rectangle r2) {
 }
 
 int main() {
-    // Create two test rectangles
     Rectangle rect1(5.0, 4.0);
     Rectangle rect2(2.0, 10.0);
 
