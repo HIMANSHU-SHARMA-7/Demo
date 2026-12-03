@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 #include <iostream>
 using namespace std;
 
@@ -31,7 +31,6 @@ int main() {
 
     return 0;
 }
-=======
 #include <iostream>
 using namespace std;
 
@@ -64,4 +63,3 @@ int main() {
 
     return 0;
 }
->>>>>>> 94df7e22f4116c53c2d7d4d12f6fb86777cbd0a9
