@@ -1,7 +1,6 @@
 package com.campus.lostfound;
 import java.time.LocalDate;
 
-/** Model class: one object represents one report. */
 public class Item {
  private int itemId;
  private String itemName,itemType,category,description,location,contactName,contactPhone,status;
