@@ -7,7 +7,6 @@ import java.time.LocalDate;
 import java.time.format.DateTimeParseException;
 import java.util.List;
 
-/** Main Swing screen. Handles input, button events and table display. */
 public class MainFrame extends JFrame {
  private final ItemDAO dao=new ItemDAO();
  private final JTextField name=new JTextField(16),category=new JTextField(16),description=new JTextField(16),
