@@ -2,7 +2,6 @@ package com.campus.lostfound;
 import java.sql.*;
 import java.util.*;
 
-/** DAO keeps SQL/database work separate from the GUI. */
 public class ItemDAO {
  public void addItem(Item x) throws Exception {
   String sql="INSERT INTO items(item_name,item_type,category,description,location,report_date,contact_name,contact_phone,status) VALUES(?,?,?,?,?,?,?,?,?)";
